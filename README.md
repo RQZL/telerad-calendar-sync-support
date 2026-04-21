@@ -15,7 +15,6 @@ Helpful links:
 - Homepage: https://telerad.rqzl.cc/
 - Privacy policy: https://telerad.rqzl.cc/privacy.html
 - Terms: https://telerad.rqzl.cc/terms.html
-- Releases: https://github.com/RQZL/telerad-calendar-sync/releases
 
 When filing a bug, please include:
 
