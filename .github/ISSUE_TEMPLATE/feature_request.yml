@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an improvement to the desktop app.
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      placeholder: I want a clearer way to see which shifts will be updated before sync runs.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      placeholder: Add a summary panel that groups inserts, updates, and deletions before apply.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Workflow details, screenshots, or examples.

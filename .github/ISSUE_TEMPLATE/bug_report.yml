@@ -1,0 +1,63 @@
+name: Bug report
+description: Report a problem with the desktop app.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+      description: Example: v2026.17.8
+      placeholder: v2026.17.8
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - macOS
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior.
+      placeholder: The app completed sync, but the Open Google Calendar button did nothing.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: The button should open the synced calendar target.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the app
+        2. Load a schedule
+        3. Connect Google Calendar
+        4. Apply sync
+        5. Click Open Google Calendar
+    validations:
+      required: true
+  - type: textarea
+    id: error_text
+    attributes:
+      label: Error text or logs
+      description: Paste any visible error message. Redact private data first.
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or recordings
+      description: Add links or drag files into the issue after it opens.
+  - type: markdown
+    attributes:
+      value: "Please redact schedule details, calendar names, email addresses, and any patient or credential data before posting."

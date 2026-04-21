@@ -1,0 +1,50 @@
+name: Google sign-in or verification help
+description: Report Google OAuth, consent, or calendar-access issues.
+title: "[Google] "
+labels:
+  - google
+body:
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue type
+      options:
+        - Google sign-in failed
+        - Consent screen warning
+        - Calendar access denied
+        - Verification question
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+      placeholder: v2026.17.8
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Include the exact message shown by Google or by the app. Redact private data first.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: What were you doing when this happened?
+      placeholder: I clicked Sign in to Google and saw a warning page before consent.
+*** Update File: /Users/richardloi/Documents/GitHub/telerad-calendar-sync/site/index.html
+@@
+-          <a href="https://github.com/RQZL/telerad-calendar-sync">GitHub</a>
++          <a href="https://github.com/RQZL/telerad-calendar-sync/releases">Releases</a>
+@@
+-              <a class="button button-secondary" href="https://github.com/RQZL/telerad-calendar-sync/issues">Support</a>
++              <a class="button button-secondary" href="https://github.com/RQZL/telerad-calendar-sync-support/issues">Support</a>
+@@
+-                <a class="text-link" href="https://github.com/RQZL/telerad-calendar-sync">Repository</a>
+-                <a class="text-link" href="https://github.com/RQZL/telerad-calendar-sync/issues">Open support issue</a>
++                <a class="text-link" href="https://github.com/RQZL/telerad-calendar-sync/releases">Releases</a>
++                <a class="text-link" href="https://github.com/RQZL/telerad-calendar-sync-support/issues">Open support issue</a>
+@@
+-          <a href="https://github.com/RQZL/telerad-calendar-sync/issues">Support</a>
++          <a href="https://github.com/RQZL/telerad-calendar-sync-support/issues">Support</a>

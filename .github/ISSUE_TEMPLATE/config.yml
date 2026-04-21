@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Homepage
+    url: https://telerad.rqzl.cc/
+    about: Product overview and policy links.
+  - name: Releases
+    url: https://github.com/RQZL/telerad-calendar-sync/releases
+    about: Download the latest desktop builds.
